@@ -1132,7 +1132,7 @@ dev = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "ical", specifier = "==14.3.0" },
+    { name = "ical", specifier = "==14.4.0" },
     { name = "pytest-homeassistant-custom-component", specifier = "==0.13.375" },
     { name = "ruff", specifier = "==0.17.5" },
 ]
@@ -1325,16 +1325,16 @@ wheels = [
 
 [[package]]
 name = "ical"
-version = "14.3.0"
+version = "14.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "python-dateutil" },
     { name = "tzdata" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/15/e6/1b82fa09fd4b245305f63e112796edaab3786aa1ed1ea85ed9adbf02b956/ical-14.3.0.tar.gz", hash = "sha256:6d6165d6d1d6449a3f1cb6e437f2c7ba8794e31e6a0c3162419a82b3e7e7ce76", size = 161006, upload-time = "2026-10-04T22:39:30.363Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/89/e97aa67ee5b83e2e9b255085932af8ad0f5eb149f707fc075c037850eeba/ical-14.4.0.tar.gz", hash = "sha256:8581867581b258411d6fee1b3a42158aef72e3c765ab08f120936148c3b267df", size = 157198, upload-time = "2026-12-13T17:28:18.272Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5a/ca/252019163a2186c95e455f06724f1b4381cfbb5935171bfd31425edab123/ical-14.3.0-py3-none-any.whl", hash = "sha256:40efd0c7d2a14f95c99fd287fa2a65807226f4671b40055f401568ceeb8cb3e4", size = 146707, upload-time = "2026-10-04T22:39:28.775Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/03/b9cc8ccca63086e477f09fda6bd96e1bf43a271681c572939b9a228f8c99/ical-14.4.0-py3-none-any.whl", hash = "sha256:b03a142876021de9a3f0f0b78259130d107c273031900649611077d4e489da50", size = 122142, upload-time = "2026-12-13T17:28:16.869Z" },
 ]
 
 [[package]]
